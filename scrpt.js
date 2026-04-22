@@ -1,6 +1,8 @@
-let altura = Number(prompt("Insira sua altura:"));
-if(altura >= 1.40) {
-    alert("Pode entrar no brinquedo")
+let senha = prompt("Digite sua senha");
+let digiteNovamente = prompt("Digite novamente:");
+
+if(senha = digiteNovamente) {
+    alert("Acesso permitido")
 } else {
-    alert("Altura insuficiente:")
+    alert("Acesso negado")
 }
