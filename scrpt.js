@@ -1,10 +1,10 @@
-let numero = Number(prompt("digite um numero:"));
+let valor = Number(prompt("Digite o valor da sua compra"));
 
-if (isNaN(numero)) { 
-    alert("Isso não é um numero valido") 
-} else if (numero % 2 == 0) {
-    alert("O numero que voce escreveu é par")
+let desconto, cashBack;
+if(valor >= 150) {
+    desconto = valor - (valor *2/100);
+    alert("O valor da sua compra passou de 150 ,agora ira descontar e tera um novo valor de: " + desconto);
 } else {
-    alert("O numero que voce escreveu é impar")
+    cashBack = valor *2/100;
+    alert("O valor da sua compra não passou de 150 reais, então voce tera um cashBack de: " + cashBack.toFixed(2)); 
 }
-
